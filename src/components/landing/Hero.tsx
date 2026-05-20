@@ -40,82 +40,10 @@ export function Hero() {
             </Button>
           </div>
 
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted-foreground animate-fade-in">
-            <span className="inline-flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              ROI estimado <span className="text-foreground font-semibold">650%+</span>
-            </span>
-            <span className="hidden sm:inline text-border">•</span>
-            <span className="inline-flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-              Payback proyectado <span className="text-foreground font-semibold">&lt; 2 meses</span>
-            </span>
-            <span className="hidden sm:inline text-border">•</span>
-            <span className="inline-flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-primary-glow" />
-              Implementación en <span className="text-foreground font-semibold">semanas</span>
-            </span>
-          </div>
+          
         </div>
 
-        {/* Floating mock surface */}
-        <div className="mt-20 mx-auto max-w-5xl reveal-on-mount">
-          <div className="relative rounded-2xl border border-border/80 bg-card/60 backdrop-blur-sm shadow-card overflow-hidden">
-            <div className="absolute -inset-px rounded-2xl bg-gradient-brand opacity-20 blur-2xl pointer-events-none" />
-            <div className="relative grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border/60">
-              {/* Bloque 1: Impacto en P&L */}
-              <div className="p-6 md:p-8">
-                <div className="flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-                  <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                    Impacto en la rentabilidad (P&amp;L)
-                  </p>
-                </div>
-                <ul className="mt-5 space-y-3.5">
-                  {[
-                    { v: "80%", k: "menos tiempo operativo" },
-                    { v: "3×", k: "más capacidad" },
-                    { v: "<1%", k: "tasa de errores" },
-                    { v: "650%+", k: "ROI estimado según proceso" },
-                    { v: "<2 meses", k: "payback proyectado" },
-                  ].map((s) => (
-                    <li key={s.k} className="flex items-baseline gap-3">
-                      <span className="min-w-[4.5rem] text-lg md:text-xl font-semibold tracking-tight text-gradient-brand tabular-nums">
-                        {s.v}
-                      </span>
-                      <span className="text-sm text-muted-foreground">{s.k}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Bloque 2: Actividad del sistema */}
-              <div className="p-6 md:p-8">
-                <div className="flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-                  <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                    Actividad del sistema (últimos 30 días)
-                  </p>
-                </div>
-                <ul className="mt-5 space-y-3.5">
-                  {[
-                    { v: "2,481", k: "tickets procesados" },
-                    { v: "412 hs", k: "horas ahorradas" },
-                    { v: "0.4%", k: "tasa de error" },
-                    { v: "$1.2M", k: "en ingresos automatizados" },
-                  ].map((s) => (
-                    <li key={s.k} className="flex items-baseline gap-3">
-                      <span className="min-w-[4.5rem] text-lg md:text-xl font-semibold tracking-tight text-foreground tabular-nums">
-                        {s.v}
-                      </span>
-                      <span className="text-sm text-muted-foreground">{s.k}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
+        
       </div>
     </section>
   );
