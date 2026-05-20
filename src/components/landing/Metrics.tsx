@@ -13,7 +13,7 @@ const metrics: Metric[] = [
   { value: 80, suffix: "%", label: "Menos tiempo operativo", sub: "Procesos manuales reemplazados por flujos automáticos" },
   { value: 3, suffix: "×", label: "Más capacidad", sub: "Mismo equipo, triple de operaciones procesadas" },
   { value: 1, prefix: "<", suffix: "%", label: "Tasa de errores", sub: "Validaciones y trazabilidad en cada paso" },
-  { value: 650, suffix: "%", label: "ROI año 1", sub: "Payback promedio en menos de 2 meses" },
+  { value: 650, suffix: "%+", label: "ROI estimado", sub: "Payback proyectado en menos de 2 meses según proceso" },
 ];
 
 function MetricCard({ m }: { m: Metric }) {
@@ -39,12 +39,12 @@ export function Metrics() {
       </div>
       <div className="container relative">
         <div className="max-w-2xl">
-          <p className="text-sm font-medium text-primary-glow tracking-wide uppercase">Resultados reales</p>
+          <p className="text-sm font-medium text-primary-glow tracking-wide uppercase">Impacto esperado</p>
           <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight">
             Números que mueven la <span className="text-gradient-brand">P&amp;L</span>
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Promedios medidos en proyectos productivos, no proyecciones.
+            Basado en proyectos internos y casos implementados. Los resultados varían según operación, volumen y adopción.
           </p>
         </div>
 

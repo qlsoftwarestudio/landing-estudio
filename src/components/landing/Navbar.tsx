@@ -4,9 +4,9 @@ import { Menu, X, Sparkles } from "lucide-react";
 
 const links = [
   { href: "#problema", label: "Problema" },
-  { href: "#solucion", label: "Solución" },
+  { href: "#ai-copilot", label: "AI Copilot" },
   { href: "#casos", label: "Casos" },
-  { href: "#proceso", label: "Proceso" },
+  { href: "#planes", label: "Planes" },
 ];
 
 export function Navbar() {
@@ -52,7 +52,7 @@ export function Navbar() {
 
         <div className="hidden md:flex items-center gap-3">
           <Button asChild variant="brand" size="sm">
-            <a href="#contacto">Agendar demo</a>
+            <a href="#contacto">Agendar demo de AI Copilot</a>
           </Button>
         </div>
 
@@ -79,7 +79,7 @@ export function Navbar() {
               </a>
             ))}
             <Button asChild variant="brand" className="w-full">
-              <a href="#contacto" onClick={() => setOpen(false)}>Agendar demo</a>
+              <a href="#contacto" onClick={() => setOpen(false)}>Agendar demo de AI Copilot</a>
             </Button>
           </div>
         </div>

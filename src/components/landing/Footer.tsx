@@ -22,9 +22,7 @@ export function Footer() {
                 QL <span className="text-muted-foreground font-normal">Software Studio</span>
               </span>
             </a>
-            <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-              Automatización, IA y SaaS a medida para empresas que quieren crecer sin sumar más equipo.
-            </p>
+           
           </div>
 
           <nav className="flex flex-wrap gap-x-6 gap-y-2">
@@ -36,11 +34,11 @@ export function Footer() {
           </nav>
 
           <a
-            href="mailto:hola@qlsoftware.studio"
+            href="mailto:qlsoftwarestudio@com.mar"
             className="inline-flex items-center gap-2 text-sm text-foreground hover:text-primary-glow transition-colors"
           >
             <Mail className="h-4 w-4" />
-            hola@qlsoftware.studio
+            qlsoftwarestudio@com.mar
           </a>
         </div>
 
@@ -48,7 +46,7 @@ export function Footer() {
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} QL Software Studio. Todos los derechos reservados.
           </p>
-          <p className="text-xs text-muted-foreground">Construido con foco en ROI.</p>
+          
         </div>
       </div>
     </footer>

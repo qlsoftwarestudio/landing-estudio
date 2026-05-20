@@ -25,18 +25,18 @@ export function FinalCTA() {
             </div>
 
             <h2 className="mt-6 text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05]">
-              Hablemos de cuánto podés{" "}
-              <span className="text-gradient-brand">ahorrar y escalar</span> este trimestre
+              Hablemos de tu primer{" "}
+              <span className="text-gradient-brand">AI Copilot</span> conectado al negocio
             </h2>
 
             <p className="mt-6 text-lg text-muted-foreground max-w-2xl mx-auto">
-              En 30 minutos entendemos tu operación, identificamos los procesos con mayor potencial de automatización y te mostramos un plan concreto.
+              En 30 minutos entendemos tu operación, identificamos datos y flujos prioritarios, y te recomendamos el plan de implementación más conveniente.
             </p>
 
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
               <Button asChild variant="brand" size="xl">
-                <a href="mailto:hola@qlsoftware.studio?subject=Quiero%20agendar%20una%20llamada">
-                  Agendá una llamada
+                <a href="mailto:hola@qlsoftware.studio?subject=Quiero%20agendar%20una%20demo%20de%20AI%20Copilot">
+                  Agendar demo de AI Copilot
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </Button>

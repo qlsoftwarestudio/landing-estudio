@@ -13,30 +13,29 @@ export function Hero() {
         <div className="mx-auto max-w-4xl text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-border/80 bg-card/40 px-4 py-1.5 text-xs text-muted-foreground backdrop-blur-sm animate-fade-in">
             <Sparkles className="h-3.5 w-3.5 text-primary" />
-            Automatización + IA + SaaS a medida
+            AI Copilots conectados a tus datos reales
           </div>
 
           <h1 className="mt-6 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.05] animate-fade-in">
-            Automatizá tu empresa y{" "}
-            <span className="text-gradient-brand">aumentá tu rentabilidad</span>{" "}
-            sin sumar más equipo
+            Convertí tus datos y procesos en un{" "}
+            <span className="text-gradient-brand">AI Copilot</span> para tu negocio
           </h1>
 
           <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed animate-fade-in">
-            Diseñamos software a medida e IA aplicada para empresas que están atascadas en Excel, WhatsApp y procesos manuales. Menos costo operativo, más capacidad, decisiones con datos reales.
+            Implementamos asistentes de IA conectados a tu CRM, ventas, operaciones y reportes para que tu equipo trabaje más rápido, venda mejor y tome decisiones con información real.
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 animate-fade-in">
             <Button asChild variant="brand" size="xl">
               <a href="#contacto">
-                Agendar demo
+                Agendar demo de AI Copilot
                 <ArrowRight className="h-4 w-4" />
               </a>
             </Button>
             <Button asChild variant="brand-outline" size="xl">
-              <a href="#solucion">
+              <a href="#casos">
                 <PlayCircle className="h-4 w-4" />
-                Ver cómo funciona
+                Ver casos de uso
               </a>
             </Button>
           </div>
@@ -44,12 +43,12 @@ export function Hero() {
           <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted-foreground animate-fade-in">
             <span className="inline-flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              ROI promedio <span className="text-foreground font-semibold">650%</span>
+              ROI estimado <span className="text-foreground font-semibold">650%+</span>
             </span>
             <span className="hidden sm:inline text-border">•</span>
             <span className="inline-flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-              Payback <span className="text-foreground font-semibold">&lt; 2 meses</span>
+              Payback proyectado <span className="text-foreground font-semibold">&lt; 2 meses</span>
             </span>
             <span className="hidden sm:inline text-border">•</span>
             <span className="inline-flex items-center gap-2">
@@ -77,8 +76,8 @@ export function Hero() {
                     { v: "80%", k: "menos tiempo operativo" },
                     { v: "3×", k: "más capacidad" },
                     { v: "<1%", k: "tasa de errores" },
-                    { v: "650%", k: "ROI promedio (año 1)" },
-                    { v: "<2 meses", k: "payback promedio" },
+                    { v: "650%+", k: "ROI estimado según proceso" },
+                    { v: "<2 meses", k: "payback proyectado" },
                   ].map((s) => (
                     <li key={s.k} className="flex items-baseline gap-3">
                       <span className="min-w-[4.5rem] text-lg md:text-xl font-semibold tracking-tight text-gradient-brand tabular-nums">

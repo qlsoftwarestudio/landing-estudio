@@ -37,11 +37,11 @@ export function Solution() {
         <div ref={ref} className="reveal max-w-2xl">
           <p className="text-sm font-medium text-primary-glow tracking-wide uppercase">La solución</p>
           <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight">
-            Software que hace el trabajo{" "}
-            <span className="text-gradient-brand">por tu equipo</span>
+            La infraestructura para que tu{" "}
+            <span className="text-gradient-brand">AI Copilot</span> genere impacto
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            No vendemos horas de desarrollo. Diseñamos sistemas que reducen costos, escalan capacidad y te devuelven control sobre la operación.
+            No vendemos horas de desarrollo. Diseñamos asistentes, integraciones y automatizaciones que reducen costos, escalan capacidad y te devuelven control sobre la operación.
           </p>
         </div>
 
