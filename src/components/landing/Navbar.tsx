@@ -4,9 +4,10 @@ import { Menu, X, Sparkles } from "lucide-react";
 
 const links = [
   { href: "#problema", label: "Problema" },
-  { href: "#ai-copilot", label: "AI Copilot" },
-  { href: "#casos", label: "Casos" },
+  { href: "#solucion", label: "Solución" },
+  { href: "#productos", label: "Productos" },
   { href: "#planes", label: "Planes" },
+  { href: "#proceso", label: "Proceso" },
 ];
 
 export function Navbar() {
@@ -52,7 +53,13 @@ export function Navbar() {
 
         <div className="hidden md:flex items-center gap-3">
           <Button asChild variant="brand" size="sm">
-            <a href="#contacto">Agendar demo de AI Copilot</a>
+            <a
+              href="https://wa.me/5491160300788?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20QL%20Software%20Studio"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Escribinos por WhatsApp
+            </a>
           </Button>
         </div>
 
@@ -79,7 +86,14 @@ export function Navbar() {
               </a>
             ))}
             <Button asChild variant="brand" className="w-full">
-              <a href="#contacto" onClick={() => setOpen(false)}>Agendar demo de AI Copilot</a>
+              <a
+                href="https://wa.me/5491160300788?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20QL%20Software%20Studio"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setOpen(false)}
+              >
+                Escribinos por WhatsApp
+              </a>
             </Button>
           </div>
         </div>

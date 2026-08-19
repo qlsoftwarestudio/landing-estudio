@@ -3,7 +3,7 @@ import { Sparkles, Mail } from "lucide-react";
 const links = [
   { href: "#problema", label: "Problema" },
   { href: "#solucion", label: "Solución" },
-  { href: "#casos", label: "Casos" },
+  { href: "#productos", label: "Productos" },
   { href: "#proceso", label: "Proceso" },
   { href: "#contacto", label: "Contacto" },
 ];
@@ -34,11 +34,11 @@ export function Footer() {
           </nav>
 
           <a
-            href="mailto:qlsoftwarestudio@com.mar"
+            href="mailto:hola@qlsoftware.studio"
             className="inline-flex items-center gap-2 text-sm text-foreground hover:text-primary-glow transition-colors"
           >
             <Mail className="h-4 w-4" />
-            qlsoftwarestudio@com.mar
+            hola@qlsoftware.studio
           </a>
         </div>
 

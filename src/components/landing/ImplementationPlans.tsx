@@ -4,19 +4,19 @@ import { ArrowRight, Check } from "lucide-react";
 
 const plans = [
   {
-    title: "Diagnóstico AI Copilot",
-    desc: "Para detectar dónde un Copilot puede generar más impacto antes de construir.",
-    items: ["Mapeo de procesos", "Identificación de datos disponibles", "Priorización de casos de uso", "Roadmap inicial"],
+    title: "Diagnóstico",
+    desc: "Auditoría de tu operación para detectar dónde un sistema puede generar más impacto antes de invertir en desarrollo.",
+    items: ["Mapeo de procesos críticos", "Identificación de datos disponibles", "Priorización de funcionalidades", "Roadmap y estimación"],
   },
   {
-    title: "Copilot Piloto",
-    desc: "Para validar un primer caso de uso con datos reales y adopción del equipo.",
-    items: ["1 flujo o área prioritaria", "Integración con fuentes clave", "Asistente funcional", "Medición de impacto inicial"],
+    title: "MVP en semanas",
+    desc: "Un primer módulo funcional con tus datos reales para validar adopción y medir resultados antes de escalar.",
+    items: ["1 flujo o área prioritaria", "Integración con tus sistemas", "Primeros usuarios operando", "Medición de impacto inicial"],
   },
   {
-    title: "Copilot Operativo",
-    desc: "Para escalar el asistente a múltiples áreas, flujos y decisiones del negocio.",
-    items: ["Múltiples flujos conectados", "Integraciones CRM/ERP/reportes", "Automatizaciones y agentes", "Optimización continua"],
+    title: "Sistema productivo",
+    desc: "Plataforma completa conectada a tus procesos, equipos e integraciones, con evolución continua.",
+    items: ["Múltiples módulos conectados", "Integraciones CRM/ERP/reportes", "Automatizaciones y alertas", "Soporte y mejoras"],
   },
 ];
 
@@ -52,8 +52,8 @@ export function ImplementationPlans() {
                 ))}
               </ul>
               <Button asChild variant={i === 1 ? "brand" : "brand-outline"} size="sm" className="mt-8">
-                <a href="#contacto">
-                  Solicitar plan recomendado
+                <a href="https://wa.me/5491160300788?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20QL%20Software%20Studio" target="_blank" rel="noopener noreferrer">
+                  Solicitar propuesta
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </Button>

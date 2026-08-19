@@ -37,11 +37,11 @@ export function Solution() {
         <div ref={ref} className="reveal max-w-2xl">
           <p className="text-sm font-medium text-primary-glow tracking-wide uppercase">La solución</p>
           <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight">
-            La infraestructura para que tu{" "}
-            <span className="text-gradient-brand">AI Copilot</span> genere impacto
+            Sistemas a medida para tu{" "}
+            <span className="text-gradient-brand">operación real</span>
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            No vendemos horas de desarrollo. Diseñamos asistentes, integraciones y automatizaciones que reducen costos, escalan capacidad y te devuelven control sobre la operación.
+            Diseñamos plataformas, automatizaciones e integraciones que reducen costos, escalan capacidad y te devuelven control sobre la operación. Empezamos por concesionarios, pero adaptamos el sistema a cualquier pyme con procesos complejos.
           </p>
         </div>
 

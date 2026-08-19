@@ -5,10 +5,9 @@ import { AICopilot } from "@/components/landing/AICopilot";
 import { Solution } from "@/components/landing/Solution";
 import { ConversationExamples } from "@/components/landing/ConversationExamples";
 import { Metrics } from "@/components/landing/Metrics";
-import { Cases } from "@/components/landing/Cases";
+import { TradingAssistant } from "@/components/landing/TradingAssistant";
 import { ImplementationPlans } from "@/components/landing/ImplementationPlans";
 import { Process } from "@/components/landing/Process";
-import { Differentiators } from "@/components/landing/Differentiators";
 import { FinalCTA } from "@/components/landing/FinalCTA";
 import { Footer } from "@/components/landing/Footer";
 
@@ -22,10 +21,9 @@ const Index = () => {
         <AICopilot />
         <Solution />
         <ConversationExamples />
-        <Cases />
+        <Products />
         <ImplementationPlans />
         <Process />
-        <Differentiators />
         <FinalCTA />
       </main>
       <Footer />

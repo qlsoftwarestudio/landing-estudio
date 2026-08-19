@@ -31,12 +31,13 @@ export function AICopilot() {
     <section id="ai-copilot" className="relative py-24 md:py-32 border-t border-border/60">
       <div className="container">
         <div ref={ref} className="reveal max-w-2xl">
-          <p className="text-sm font-medium text-primary-glow tracking-wide uppercase">AI Copilot</p>
+          <p className="text-sm font-medium text-primary-glow tracking-wide uppercase">Capacidades</p>
           <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight">
-            ¿Qué puede hacer un <span className="text-gradient-brand">AI Copilot</span> por tu empresa?
+            Tecnología que responde a tu{" "}
+            <span className="text-gradient-brand">operación</span>
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Un asistente conectado a tus datos, sistemas y reglas de negocio para consultar, priorizar y ejecutar tareas con contexto real.
+            Desde automatizaciones hasta asistentes conectados a tus datos, construimos herramientas que tu equipo usa todos los días para vender, operar y decidir mejor.
           </p>
         </div>
 
