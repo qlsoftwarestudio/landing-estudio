@@ -73,10 +73,15 @@ export function Products() {
               </ul>
 
               <div className="mt-8 flex flex-col sm:flex-row gap-3">
+                <Button asChild variant="brand" size="sm">
+                  <a href="https://landing-consessio.vercel.app/" target="_blank" rel="noopener noreferrer">
+                    Ver Concessio
+                    <ArrowRight className="h-4 w-4" />
+                  </a>
+                </Button>
                 <Button asChild variant="brand-outline" size="sm">
                   <a href="https://wa.me/5491160300788?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Consessio" target="_blank" rel="noopener noreferrer">
-                    Consultar por Consessio
-                    <ArrowRight className="h-4 w-4" />
+                    Consultar por WhatsApp
                   </a>
                 </Button>
               </div>
