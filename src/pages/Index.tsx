@@ -5,7 +5,7 @@ import { AICopilot } from "@/components/landing/AICopilot";
 import { Solution } from "@/components/landing/Solution";
 import { ConversationExamples } from "@/components/landing/ConversationExamples";
 import { Metrics } from "@/components/landing/Metrics";
-import { TradingAssistant } from "@/components/landing/TradingAssistant";
+import { Products } from "@/components/landing/Products";
 import { ImplementationPlans } from "@/components/landing/ImplementationPlans";
 import { Process } from "@/components/landing/Process";
 import { FinalCTA } from "@/components/landing/FinalCTA";
